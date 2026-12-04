@@ -1,9 +1,9 @@
 # Computational Verification for the Minimum Non-Self-Centrality Number of Trees
 
-This repository contains the Python script used to independently check the mathematical results in the manuscript **“Minimum Non-Self-Centrality Number of Trees With a Fixed Number of Pendant Vertices.”**
+This repository contains the Python script used to independently check the mathematical results in the manuscript **“Minimum Non-Self-Centrality Number of Trees with Given Order and Number of Leaves: Extremal Trees and Stability.”**
 
 **Author:** Thu-Huong Nguyen  
-**Affiliation:** Can Tho University, Vietnam  
+**Affiliation:** Faculty of Mathematics and Informatics, Teacher College, Can Tho University, Vietnam  
 **Contact:** nthuong@ctu.edu.vn
 
 ## Repository contents
